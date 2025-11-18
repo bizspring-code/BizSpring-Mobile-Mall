@@ -6,7 +6,7 @@ BizSpring vue3
 #### Software Architecture
 Software architecture description
 
-#### Installation
+#### Installation 
 
 1.  `xxxx`
 2.  `xxxx`
