@@ -63,12 +63,11 @@ VUE3页面（跨境电商）
 ## <font style="color:rgb(64, 72, 91);">系统展示</font>
 ![](mobile-shop.png)
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL |
-| --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png) | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) |
-| 商家 | ![](shop-merchant-h5.png) | ![](shop-merchant-apk.png) | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+# 体验地址(b2c商城)
+| 系统 | PC URL | H5 URL |
+| --- |  --- | --- |
+| 商城 | https://b2c.bizspring.cn | https://b2c.bizspring.cn |
+| 管理 | https://b2c.bizspring.cn/manager/  | https://b2c.bizspring.cn/manager/ |
 
 
 ### 开源文档
@@ -105,12 +104,11 @@ VUE3页面（跨境电商）
 | 商城框架 | Uniapp+vue(一套代码多平台发布) |
 
 
-# 体验地址
-| 系统 | H5二维码 | APP下载 | H5 URL |
-| --- | --- | --- | --- |
-| 商城 | ![](shop-shop-h5.png) | ![](shop-shop-apk.png) | [https://shop.bizspring.cn/shop/#](https://shop.bizspring.cn/shop/#) |
-| 商家 | ![](shop-merchant-h5.png) | ![](shop-merchant-apk.png) | [https://shop.bizspring.cn/merchant/#](https://shop.bizspring.cn/merchant/#) |
-| 管理 | [https://shop.bizspring.cn](https://shop.bizspring.cn) |  | [https://shop.bizspring.cn](https://shop.bizspring.cn) |
+# 体验地址（b2c商城）
+| 系统 | PC URL | H5 URL |
+| --- |  --- | --- |
+| 商城 | https://b2c.bizspring.cn | https://b2c.bizspring.cn |
+| 管理 | https://b2c.bizspring.cn/manager/  | https://b2c.bizspring.cn/manager/ |
 
 
 ## <font style="color:rgb(64, 72, 91);">代码目录</font>
